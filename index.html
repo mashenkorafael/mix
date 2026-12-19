@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кафе «MIX» — кофе, десерты, завтраки и бизнес-ланчи</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand logo-text" href="#top">MIX</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-lg-4 gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="#menu">Меню</a></li>
+            <li class="nav-item"><a class="nav-link" href="#order">Заказ</a></li>
+            <li class="nav-item"><a class="nav-link" href="#reviews">Отзывы</a></li>
+            <li class="nav-item"><a class="nav-link" href="#loyalty">Бонусы</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacts">Контакты</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-3 mt-2 mt-lg-0">
+            <a href="tel:+78881234567" class="header-phone">+7 (888) 123-45-67</a>
+            <a href="#order" class="btn btn-amber rounded-pill px-4 fw-semibold">Заказать заранее</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Первый экран -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7">
+            <div class="hero-badge mb-3">Кофейня в центре города · открыто до 22:00</div>
+            <h1 class="hero-title">MIX</h1>
+            <p class="hero-subtitle mt-3 mb-4">
+              Кофе, десерты, завтраки и бизнес-ланчи в центре города.<br>
+              Закажите заранее — заберите без очереди.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#menu" class="btn btn-amber btn-lg rounded-pill px-4 fw-semibold">Смотреть меню</a>
+              <a href="#order" class="btn btn-outline-light btn-lg rounded-pill px-4">Заказать заранее</a>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="d-flex flex-column gap-3">
+              <div class="stat-card">
+                <span class="stat-value">4,9</span>
+                <span class="stat-label">средняя оценка гостей</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-value">12 мин</span>
+                <span class="stat-label">среднее время выдачи</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-value">8</span>
+                <span class="stat-label">позиций в ланч-меню</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Раздел Меню -->
+    <section id="menu" class="py-5">
+      <div class="container">
+        <div class="row align-items-center justify-content-between mb-4 g-3">
+          <div class="col-lg-5">
+            <h2 class="section-title mb-2">Меню</h2>
+            <p class="menu-lead mb-0">
+              Всё готовим на месте каждый день. Отметьте позиции кнопкой «В заказ» — соберём к вашему приходу.
+            </p>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="filter-row d-flex flex-wrap align-items-center justify-content-lg-end gap-2 mb-2">
+              <span class="filter-caption me-1">Категория</span>
+              <input class="vh" type="radio" name="cat" id="c-all" checked>
+              <label for="c-all" class="filter-pill">Все</label>
+
+              <input class="vh" type="radio" name="cat" id="c-coffee">
+              <label for="c-coffee" class="filter-pill">Кофе</label>
+
+              <input class="vh" type="radio" name="cat" id="c-dessert">
+              <label for="c-dessert" class="filter-pill">Десерты</label>
+
+              <input class="vh" type="radio" name="cat" id="c-breakfast">
+              <label for="c-breakfast" class="filter-pill">Завтраки</label>
+
+              <input class="vh" type="radio" name="cat" id="c-lunch">
+              <label for="c-lunch" class="filter-pill">Ланчи</label>
+            </div>
+
+            <div class="filter-row d-flex flex-wrap align-items-center justify-content-lg-end gap-2">
+              <span class="filter-caption me-1">Цена</span>
+              <input class="vh" type="radio" name="price" id="p-all" checked>
+              <label for="p-all" class="filter-pill">Любая</label>
+
+              <input class="vh" type="radio" name="price" id="p-1">
+              <label for="p-1" class="filter-pill">до 200 ₽</label>
+
+              <input class="vh" type="radio" name="price" id="p-2">
+              <label for="p-2" class="filter-pill">200–350 ₽</label>
+
+              <input class="vh" type="radio" name="price" id="p-3">
+              <label for="p-3" class="filter-pill">от 351 ₽</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Карточки меню -->
+        <div class="row g-4">
+          <div class="col-12 col-sm-6 col-lg-3 dish" data-cat="coffee" data-p="1">
+            <article class="menu-card h-100 d-flex flex-column">
+              <div class="menu-card-img">
+                <img src="images/cappuccino.png" alt="Капучино">
+              </div>
+              <div class="menu-card-body d-flex flex-column flex-grow-1">
+                <h3 class="menu-card-title">Капучино</h3>
+                <p class="menu-card-desc">Эспрессо и плотная молочная пена.</p>
+                <div class="mt-auto d-flex align-items-center justify-content-between pt-2">
+                  <span class="menu-card-price">190 ₽</span>
+                  <label class="order-check-btn">
+                    <input type="checkbox" form="orderform" name="item" value="Капучино — 190 ₽">
+                    <span>В заказ</span>
+                  </label>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3 dish" data-cat="coffee" data-p="2">
+            <article class="menu-card h-100 d-flex flex-column">
+              <div class="menu-card-img">
+                <img src="images/raf.png" alt="Раф">
+              </div>
+              <div class="menu-card-body d-flex flex-column flex-grow-1">
+                <h3 class="menu-card-title">Раф</h3>
+                <p class="menu-card-desc">Сливки, ваниль и мягкий эспрессо.</p>
+                <div class="mt-auto d-flex align-items-center justify-content-between pt-2">
+                  <span class="menu-card-price">280 ₽</span>
+                  <label class="order-check-btn">
+                    <input type="checkbox" form="orderform" name="item" value="Раф — 280 ₽">
+                    <span>В заказ</span>
+                  </label>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3 dish" data-cat="dessert" data-p="1">
+            <article class="menu-card h-100 d-flex flex-column">
+              <div class="menu-card-img">
+                <img src="images/croissant.png" alt="Круассан">
+              </div>
+              <div class="menu-card-body d-flex flex-column flex-grow-1">
+                <h3 class="menu-card-title">Круассан</h3>
+                <p class="menu-card-desc">Слоёный, с хрустящей корочкой.</p>
+                <div class="mt-auto d-flex align-items-center justify-content-between pt-2">
+                  <span class="menu-card-price">150 ₽</span>
+                  <label class="order-check-btn">
+                    <input type="checkbox" form="orderform" name="item" value="Круассан — 150 ₽">
+                    <span>В заказ</span>
+                  </label>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3 dish" data-cat="dessert" data-p="2">
+            <article class="menu-card h-100 d-flex flex-column">
+              <div class="menu-card-img">
+                <img src="images/cheesecake.png" alt="Чизкейк">
+              </div>
+              <div class="menu-card-body d-flex flex-column flex-grow-1">
+                <h3 class="menu-card-title">Чизкейк</h3>
+                <p class="menu-card-desc">Классический, на песочной основе.</p>
+                <div class="mt-auto d-flex align-items-center justify-content-between pt-2">
+                  <span class="menu-card-price">260 ₽</span>
+                  <label class="order-check-btn">
+                    <input type="checkbox" form="orderform" name="item" value="Чизкейк — 260 ₽">
+                    <span>В заказ</span>
+                  </label>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3 dish" data-cat="breakfast" data-p="2">
+            <article class="menu-card h-100 d-flex flex-column">
+              <div class="menu-card-img">
+                <img src="images/syrniki.png" alt="Сырники">
+              </div>
+              <div class="menu-card-body d-flex flex-column flex-grow-1">
+                <h3 class="menu-card-title">Сырники</h3>
+                <p class="menu-card-desc">Со сметаной и ягодным соусом.</p>
+                <div class="mt-auto d-flex align-items-center justify-content-between pt-2">
+                  <span class="menu-card-price">250 ₽</span>
+                  <label class="order-check-btn">
+                    <input type="checkbox" form="orderform" name="item" value="Сырники — 250 ₽">
+                    <span>В заказ</span>
+                  </label>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3 dish" data-cat="breakfast" data-p="2">
+            <article class="menu-card h-100 d-flex flex-column">
+              <div class="menu-card-img">
+                <img src="images/omelet.png" alt="Омлет с сыром">
+              </div>
+              <div class="menu-card-body d-flex flex-column flex-grow-1">
+                <h3 class="menu-card-title">Омлет с сыром</h3>
+                <p class="menu-card-desc">Из трёх яиц, с зеленью и тостом.</p>
+                <div class="mt-auto d-flex align-items-center justify-content-between pt-2">
+                  <span class="menu-card-price">230 ₽</span>
+                  <label class="order-check-btn">
+                    <input type="checkbox" form="orderform" name="item" value="Омлет с сыром — 230 ₽">
+                    <span>В заказ</span>
+                  </label>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3 dish" data-cat="lunch" data-p="2">
+            <article class="menu-card h-100 d-flex flex-column">
+              <div class="menu-card-img">
+                <img src="images/lunch_standard.png" alt="Ланч Стандарт">
+              </div>
+              <div class="menu-card-body d-flex flex-column flex-grow-1">
+                <h3 class="menu-card-title">Ланч «Стандарт»</h3>
+                <p class="menu-card-desc">Суп, горячее и напиток на выбор.</p>
+                <div class="mt-auto d-flex align-items-center justify-content-between pt-2">
+                  <span class="menu-card-price">350 ₽</span>
+                  <label class="order-check-btn">
+                    <input type="checkbox" form="orderform" name="item" value="Ланч «Стандарт» — 350 ₽">
+                    <span>В заказ</span>
+                  </label>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3 dish" data-cat="lunch" data-p="3">
+            <article class="menu-card h-100 d-flex flex-column">
+              <div class="menu-card-img">
+                <img src="images/lunch_maxi.png" alt="Ланч Макси">
+              </div>
+              <div class="menu-card-body d-flex flex-column flex-grow-1">
+                <h3 class="menu-card-title">Ланч «Макси»</h3>
+                <p class="menu-card-desc">Салат, суп, горячее, десерт и напиток.</p>
+                <div class="mt-auto d-flex align-items-center justify-content-between pt-2">
+                  <span class="menu-card-price">420 ₽</span>
+                  <label class="order-check-btn">
+                    <input type="checkbox" form="orderform" name="item" value="Ланч «Макси» — 420 ₽">
+                    <span>В заказ</span>
+                  </label>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Предзаказ -->
+    <section id="order" class="py-5">
+      <div class="container">
+        <h2 class="section-title mb-2">Заказать заранее</h2>
+        <p class="text-muted mb-4">Оставьте заявку — подтвердим заказ звонком и соберём его точно ко времени.</p>
+
+        <div class="content-panel">
+          <form id="orderform" action="#order-ok" method="get">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="mb-3">
+                  <label for="order-name" class="form-label fw-semibold">Имя</label>
+                  <input type="text" id="order-name" name="name" class="form-control custom-input" placeholder="Как к вам обращаться" required>
+                </div>
+
+                <div class="mb-3">
+                  <label for="order-phone" class="form-label fw-semibold">Телефон</label>
+                  <input type="tel" id="order-phone" name="phone" class="form-control custom-input" placeholder="+7 (___) ___-__-__" required>
+                </div>
+
+                <div class="mb-3">
+                  <span class="form-label fw-semibold d-block">Как получить</span>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="method" id="method-pickup" value="Самовывоз" checked>
+                    <label class="form-check-label" for="method-pickup">Заберу сам</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="method" id="method-delivery" value="Доставка">
+                    <label class="form-check-label" for="method-delivery">Доставка</label>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="order-time" class="form-label fw-semibold">Ко времени</label>
+                  <input type="text" id="order-time" name="time" class="form-control custom-input" placeholder="Например, сегодня к 13:30" required>
+                </div>
+              </div>
+
+              <div class="col-md-6 d-flex flex-column">
+                <div class="mb-3 flex-grow-1 d-flex flex-column">
+                  <label for="order-comment" class="form-label fw-semibold">Адрес доставки и пожелания</label>
+                  <textarea id="order-comment" name="comment" class="form-control custom-input flex-grow-1" rows="5" placeholder="Улица, дом, комментарий к заказу"></textarea>
+                </div>
+
+                <div>
+                  <button type="submit" class="btn btn-amber rounded-pill px-4 py-2 fw-semibold">Отправить заказ</button>
+                  <div id="order-ok" class="form-alert mt-2">Заявка отправлена! Скоро позвоним для подтверждения.</div>
+                  <div class="form-check mt-2">
+                    <input class="form-check-input" type="checkbox" id="order-consent" name="consent" required checked>
+                    <label class="form-check-label small text-muted" for="order-consent">
+                      Нажимая кнопку, вы соглашаетесь с обработкой персональных данных.
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section id="reviews" class="py-5">
+      <div class="container">
+        <div class="d-flex flex-wrap align-items-center justify-content-between mb-4 gap-2">
+          <h2 class="section-title mb-0">Отзывы</h2>
+          <div class="rating-summary">
+            <span class="stars-gold">★★★★★</span>
+            <strong class="ms-1">4,9 из 5</strong>
+            <span class="text-muted">· 320 отзывов</span>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="content-panel h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="stars-gold mb-3">★★★★★</div>
+                <p class="fs-5 mb-3">«Лучший капучино в районе. Ланч «Стандарт» — сытно и быстро, заказ забрал без очереди.»</p>
+              </div>
+              <div class="fw-bold">Алексей</div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="content-panel h-100">
+              <form action="#review-ok" method="get">
+                <div class="mb-3">
+                  <label for="rev-name" class="form-label fw-semibold">Имя</label>
+                  <input type="text" id="rev-name" name="name" class="form-control custom-input" placeholder="Ваше имя" required>
+                </div>
+
+                <div class="mb-3">
+                  <label for="rev-rating" class="form-label fw-semibold">Оценка</label>
+                  <select id="rev-rating" name="rating" class="form-select custom-input" required>
+                    <option value="">Выберите</option>
+                    <option value="5">5 — Отлично</option>
+                    <option value="4">4 — Хорошо</option>
+                    <option value="3">3 — Нормально</option>
+                    <option value="2">2 — Плохо</option>
+                    <option value="1">1 — Ужасно</option>
+                  </select>
+                </div>
+
+                <div class="mb-3">
+                  <label for="rev-text" class="form-label fw-semibold">Отзыв</label>
+                  <textarea id="rev-text" name="text" class="form-control custom-input" rows="3" placeholder="Расскажите о визите" required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-amber rounded-pill px-4 py-2 fw-semibold">Оставить отзыв</button>
+                <div id="review-ok" class="form-alert mt-2">Спасибо за отзыв! Он появится на сайте после проверки.</div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Бонусная карта -->
+    <section id="loyalty" class="py-5">
+      <div class="container">
+        <h2 class="section-title mb-2">Бонусная карта</h2>
+        <p class="text-muted mb-4">Копите баллы с каждого заказа и получайте подарки от кофейни.</p>
+
+        <div class="row g-4 mb-4">
+          <div class="col-md-4">
+            <div class="content-panel h-100">
+              <h3 class="h5 fw-bold">Гость</h3>
+              <p class="text-muted mb-0">Первые 4 заказа: возврат 3% баллами на бонусный счёт.</p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="content-panel h-100">
+              <h3 class="h5 fw-bold">Свой</h3>
+              <p class="text-muted mb-0">От 5 заказов: кэшбэк 5% и бесплатный десерт ко дню рождения.</p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="content-panel loyalty-accent h-100">
+              <h3 class="h5 fw-bold">MIX-друг</h3>
+              <p class="text-muted mb-0">От 15 заказов: возврат 7% и каждый десятый кофе в подарок.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="content-panel">
+          <form action="#card-ok" method="get" class="row g-3 align-items-end">
+            <div class="col-md-4">
+              <label for="card-name" class="form-label fw-semibold">Имя</label>
+              <input type="text" id="card-name" name="name" class="form-control custom-input" placeholder="Ваше имя" required>
+            </div>
+            <div class="col-md-4">
+              <label for="card-phone" class="form-label fw-semibold">Телефон</label>
+              <input type="tel" id="card-phone" name="phone" class="form-control custom-input" placeholder="+7 (___) ___-__-__" required>
+            </div>
+            <div class="col-md-4">
+              <button type="submit" class="btn btn-amber rounded-pill px-4 py-2 fw-semibold w-100">Получить карту</button>
+            </div>
+            <div class="col-12">
+              <div id="card-ok" class="form-alert">Бонусная карта оформлена! Привязали её к вашему номеру телефона.</div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал сайта -->
+  <footer id="contacts" class="site-footer pt-5 pb-4" itemscope itemtype="https://schema.org/CafeOrCoffeeShop">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary-subtle">
+        <div class="col-md-4">
+          <div class="logo-text mb-2" itemprop="name">MIX</div>
+          <p class="footer-desc mb-2" itemprop="description">
+            Кофе, десерты, завтраки и бизнес-ланчи в центре города.
+          </p>
+          <p class="footer-desc mb-0" itemprop="address">г. Омск, пр-т Мира, 42</p>
+        </div>
+
+        <div class="col-md-5 d-flex flex-wrap align-items-center gap-3 gap-lg-4">
+          <a href="#menu" class="footer-link">Меню</a>
+          <a href="#order" class="footer-link">Заказ</a>
+          <a href="#reviews" class="footer-link">Отзывы</a>
+          <a href="#loyalty" class="footer-link">Бонусы</a>
+          <a href="#contacts" class="footer-link">Контакты</a>
+        </div>
+
+        <div class="col-md-3 text-md-end">
+          <a href="tel:+78881234567" class="footer-phone d-block" itemprop="telephone">+7 (888) 123-45-67</a>
+          <span class="footer-hours">Ежедневно с 8:00 до 22:00</span>
+          <meta itemprop="openingHours" content="Mo-Su 08:00-22:00">
+        </div>
+      </div>
+
+      <div class="d-flex flex-wrap justify-content-between pt-3 small footer-bottom">
+        <span>© 2026 Кофейня «MIX»</span>
+        <span>Все права защищены</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

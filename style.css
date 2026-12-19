@@ -1,0 +1,319 @@
+:root {
+  --espresso: #3C1814;
+  --amber: #F59E0B;
+  --amber-hover: #D97706;
+  --bg-cream: #F7F5F2;
+  --card-bg: #F3F2F0;
+  --border-soft: #E5E0D8;
+  --text-main: #2A1411;
+  --text-muted: #6E5D59;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--text-main);
+  font-family: 'Inter', system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+/* Шапка */
+.site-header {
+  background-color: var(--espresso);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.logo-text {
+  font-family: 'Unbounded', sans-serif;
+  font-weight: 800;
+  font-size: 1.5rem;
+  color: #FFFFFF !important;
+}
+
+.site-header .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.site-header .nav-link:hover {
+  color: #FFFFFF;
+}
+
+.header-phone {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Кнопка */
+.btn-amber {
+  background-color: var(--amber);
+  color: #1F1209;
+  border: none;
+}
+
+.btn-amber:hover {
+  background-color: var(--amber-hover);
+  color: #1F1209;
+}
+
+/* Первый экран */
+.hero-section {
+  background-color: var(--espresso);
+  color: #FFFFFF;
+  padding: 4rem 0 4.5rem;
+}
+
+.hero-badge {
+  display: inline-block;
+  padding: 0.4rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.hero-title {
+  font-family: 'Unbounded', sans-serif;
+  font-weight: 800;
+  font-size: clamp(4rem, 11vw, 7.5rem);
+  line-height: 0.95;
+  margin: 0;
+}
+
+.hero-subtitle {
+  font-size: 1.15rem;
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 520px;
+}
+
+.stat-card {
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 16px;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.stat-value {
+  font-family: 'Unbounded', sans-serif;
+  font-weight: 700;
+  font-size: 1.65rem;
+  color: var(--amber);
+  white-space: nowrap;
+}
+
+.stat-label {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.95rem;
+}
+
+/* Заголовки секций */
+.section-title {
+  font-family: 'Unbounded', sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.75rem, 3.5vw, 2.35rem);
+  color: var(--espresso);
+}
+
+.menu-lead {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+/* Фильтры меню */
+.vh {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+
+.filter-caption {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.filter-pill {
+  padding: 0.35rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-soft);
+  background-color: #FFFFFF;
+  color: var(--text-main);
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.filter-row input:checked + .filter-pill {
+  background-color: var(--espresso);
+  border-color: var(--espresso);
+  color: #FFFFFF;
+}
+
+/* Карточки меню */
+.menu-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-soft);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(60, 24, 20, 0.08);
+}
+
+.menu-card-img {
+  height: 185px;
+  background-color: var(--card-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 10px 0;
+}
+
+.menu-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.menu-card-body {
+  padding: 0.75rem 1.25rem 1.25rem;
+}
+
+.menu-card-title {
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--text-main);
+  margin-bottom: 0.35rem;
+}
+
+.menu-card-desc {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.menu-card-price {
+  font-weight: 800;
+  font-size: 1.15rem;
+  color: var(--espresso);
+}
+
+.order-check-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.9rem;
+  border: 1px solid var(--border-soft);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  background-color: #FFFFFF;
+}
+
+.order-check-btn input {
+  accent-color: var(--espresso);
+}
+
+/* Фильтрация без JS */
+#menu:has(#c-coffee:checked) .dish:not([data-cat="coffee"]),
+#menu:has(#c-dessert:checked) .dish:not([data-cat="dessert"]),
+#menu:has(#c-breakfast:checked) .dish:not([data-cat="breakfast"]),
+#menu:has(#c-lunch:checked) .dish:not([data-cat="lunch"]),
+#menu:has(#p-1:checked) .dish:not([data-p="1"]),
+#menu:has(#p-2:checked) .dish:not([data-p="2"]),
+#menu:has(#p-3:checked) .dish:not([data-p="3"]) {
+  display: none;
+}
+
+/* Панели форм и отзывов */
+.content-panel {
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-soft);
+  border-radius: 20px;
+  padding: 2rem;
+}
+
+.loyalty-accent {
+  border: 2px solid var(--amber);
+}
+
+.custom-input {
+  background-color: #F4F2EE;
+  border: 1px solid var(--border-soft);
+  border-radius: 12px;
+  padding: 0.7rem 0.95rem;
+}
+
+.custom-input:focus {
+  background-color: #FFFFFF;
+  border-color: var(--espresso);
+  box-shadow: 0 0 0 0.2rem rgba(60, 24, 20, 0.12);
+}
+
+.stars-gold {
+  color: var(--amber);
+  letter-spacing: 2px;
+}
+
+/* Уведомление об отправке формы на чистом CSS */
+.form-alert {
+  display: none;
+  padding: 0.65rem 1rem;
+  border-radius: 12px;
+  background-color: #ECFDF5;
+  border: 1px solid #A7F3D0;
+  color: #065F46;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.form-alert:target {
+  display: block;
+}
+
+/* Подвал */
+.site-footer {
+  background-color: var(--espresso);
+  color: #FFFFFF;
+  min-height: 240px;
+}
+
+.footer-desc {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 0.9rem;
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: var(--amber);
+}
+
+.footer-phone {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+
+.footer-hours {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.85rem;
+}
+
+.footer-bottom {
+  color: rgba(255, 255, 255, 0.5);
+}
